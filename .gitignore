@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Generated outputs
+outputs/
+*.png
+*.pdf
+*.docx
+*.zip
+
+# Data file (too large; see README for how to obtain)
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
